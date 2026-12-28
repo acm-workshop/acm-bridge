@@ -6,7 +6,7 @@ A Windows companion application for compatible ACM mods in BeamNG.drive.
 
 Stable versions will be distributed through [GitHub Releases](https://github.com/acm-workshop/acm-bridge/releases) as `ACM_Bridge.exe`.
 
-This repository is currently private and no release has been published. Access is limited to authorized GitHub accounts.
+Public stable releases are available without signing in to GitHub. Repository write access remains restricted.
 
 ## Compatibility
 
